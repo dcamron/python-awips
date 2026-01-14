@@ -32,7 +32,7 @@ Pip Install
 
 
 Micromamba (conda) Install
-~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 ::
 
@@ -66,7 +66,7 @@ Please feel free to reach out to us at our support email at **support-awips@unid
 
    api/index
    datatypes
-   examples/index
+   examples
    dev
    gridparms
    about

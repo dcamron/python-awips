@@ -12,12 +12,12 @@ AWIPS takes a unified approach to data ingest, and most data types
 follow a standard path through the system. At a high level, data flow
 describes the path taken by a piece of data from its source to its
 display by a client system. This path starts with data requested and
-stored by an `LDM <#ldm>`_ client and includes the decoding of the data
+stored by an `LDM`_ client and includes the decoding of the data
 and storing of decoded data in a form readable and displayable by the
 end user.
 
 The AWIPS ingest and request processes are a highly distributed
-system, and the messaging broken `Qpid <#qpid>`_ is used for
+system, and the messaging broken `Qpid`_ is used for
 inter-process communication.
 
 .. figure:: http://www.unidata.ucar.edu/software/awips2/images/awips2_coms.png

@@ -25,8 +25,7 @@ import os
 # If extensions (or modules to document with autodoc) are in another directory,
 # add these directories to sys.path here. If the directory is relative to the
 # documentation root, use os.path.abspath to make it absolute, like shown here.
-sys.path.insert(0, os.path.abspath('.'))
-sys.path.insert(0, os.path.abspath('../..'))
+sys.path.insert(0, os.path.abspath('../examples'))
 
 # If your documentation needs a minimal Sphinx version, state it here.
 #needs_sphinx = '1.0'
@@ -39,7 +38,7 @@ extensions = [
     'sphinx.ext.intersphinx',
     'sphinx.ext.viewcode',
     'sphinx.ext.autosectionlabel',
-    'notebook_gen_sphinxext'
+    'nbsphinx',
 ]
 
 # Add any paths that contain templates here, relative to this directory.
@@ -58,7 +57,7 @@ master_doc = 'index'
 
 # General information about the project.
 project = 'python-awips'
-copyright = '2025, NSF Unidata'
+copyright = '2026, NSF Unidata'
 author = 'NSF Unidata'
 
 # The version info for the project you're documenting, acts as replacement for
@@ -74,7 +73,7 @@ version = '23.1.1'
 #
 # This is also used if you do content translation via gettext catalogs.
 # Usually you set "language" from the command line for these cases.
-language = None
+language = 'en'
 
 # There are two options for replacing |today|: either, you set today to some
 # non-false value, then it is used:
@@ -147,7 +146,7 @@ html_theme = 'sphinx_rtd_theme'
 # Add any paths that contain custom static files (such as style sheets) here,
 # relative to this directory. They are copied after the builtin static files,
 # so a file named "default.css" will overwrite the builtin "default.css".
-html_static_path = ['_static']
+# html_static_path = ['_static']
 
 # Add any extra paths that contain custom files (such as robots.txt or
 # .htaccess) here, relative to this directory. These files are copied
@@ -293,6 +292,8 @@ texinfo_documents = [
 # If true, do not generate a @detailmenu in the "Top" node's menu.
 #texinfo_no_detailmenu = False
 
+# -- Additional Options ---------------------------------------------------
+
 # Set up mapping for other projects' docs
 intersphinx_mapping = {
                        'matplotlib': ('http://matplotlib.org/', None),
@@ -301,3 +302,6 @@ intersphinx_mapping = {
                        'pint': ('http://pint.readthedocs.org/en/stable/', None),
                        'python': ('http://docs.python.org', None)
                        }
+
+# nbsphinx config
+nbsphinx_execute = 'always'
