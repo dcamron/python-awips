@@ -66,7 +66,7 @@ Please feel free to reach out to us at our support email at **support-awips@unid
 
    api/index
    datatypes
-   examples
+   examples/README
    dev
    gridparms
    about

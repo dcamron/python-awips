@@ -50,7 +50,7 @@ help:
 
 .PHONY: clean
 clean:
-	rm -rf $(BUILDDIR)/* source/examples/generated/*
+	rm -rf $(BUILDDIR)/*
 
 .PHONY: html
 html:
