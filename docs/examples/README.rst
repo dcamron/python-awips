@@ -5,8 +5,7 @@ Examples
 Test text.
 
 .. nbgallery::
-    :name: example-notebooks
+    :titlesonly:
     :glob:
-    :maxdepth: 1
 
     notebooks/*
